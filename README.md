@@ -4,7 +4,7 @@
 
 | 订单 | 作品 | GitHub 地址 | 当前状态 |
 | --- | --- | --- | --- |
-| 20 | 门店海报与图文 | [公开评审仓库](https://github.com/clinsons-cloud/saig-20-store-design-review) | 示例门店设计稿 · [e3c3125](https://github.com/clinsons-cloud/saig-20-store-design-review/commit/e3c312585c9092dc428a1a209253050251f2177c) |
+| 20 | 门店海报和图文系统 | [公开系统仓库](https://github.com/clinsons-cloud/saig-20-store-design) | [可运行版 b0d7ff2](https://github.com/clinsons-cloud/saig-20-store-design/commit/b0d7ff25c56c72b53199c7ff14c10b3b597c0bd6) · [示例门店设计稿](https://github.com/clinsons-cloud/saig-20-store-design-review) |
 | 22 | 江岸印象 | [公开评审仓库](https://github.com/clinsons-cloud/saig-22-jiang-an-design-review) | 公开评审源码 · [dbf4f35](https://github.com/clinsons-cloud/saig-22-jiang-an-design-review/commit/dbf4f3597bd29e54122c0684626687acbdf2c467) |
 | 23 | 江岸慢慢讲 | [公开评审仓库](https://github.com/clinsons-cloud/saig-23-jiang-an-guide-review) | 公开评审源码 · [53e1dd1](https://github.com/clinsons-cloud/saig-23-jiang-an-guide-review/commit/53e1dd19c8c24032aa9a92d898370732860ef024) |
 | 24 | 江岸行笺 | [公开评审仓库](https://github.com/clinsons-cloud/saig-24-jiang-an-events-review) | 公开评审源码 · [0a8b863](https://github.com/clinsons-cloud/saig-24-jiang-an-events-review/commit/0a8b863e6f875e8e0d0675807e5dcfaf4383f28a) |
